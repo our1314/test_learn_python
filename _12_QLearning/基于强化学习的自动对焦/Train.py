@@ -1,4 +1,5 @@
 # ---------- 4. 训练与评估 ----------
+import torch
 import numpy as np
 from .Agent import DQNAgent
 from .Environment import SimulatedAutofocusEnv
